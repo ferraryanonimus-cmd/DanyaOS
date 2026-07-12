@@ -28,7 +28,11 @@
     </configurations>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="76d8da44-df8f-415a-be6b-be54ece898b0" name="Changes" comment="" />
+    <list default="true" id="76d8da44-df8f-415a-be6b-be54ece898b0" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -41,6 +45,9 @@
   <component name="ExportToHTMLSettings">
     <option name="printScope" value="1" />
     <option name="OUTPUT_DIRECTORY" value="$USER_HOME$/OneDrive/Рабочий стол" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="MacroExpansionManager">
     <option name="directoryName" value="UVHhrgcD" />
@@ -66,41 +73,45 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;C/C++ File.17_question_EGE.cpp.executor&quot;: &quot;Run&quot;,
-    &quot;C/C++ File.Ege_num_25_type_two.cpp.executor&quot;: &quot;Run&quot;,
-    &quot;C/C++ File.Ege_number24_two.cpp.executor&quot;: &quot;Run&quot;,
-    &quot;C/C++ File.Ege_number_24.cpp.executor&quot;: &quot;Run&quot;,
-    &quot;C/C++ File.Ege_number_25.cpp.executor&quot;: &quot;Run&quot;,
-    &quot;C/C++ File.Question_17_two.cpp.executor&quot;: &quot;Run&quot;,
-    &quot;C/C++ File.The_TwoWeekStuding.cpp.executor&quot;: &quot;Run&quot;,
-    &quot;C/C++ File.main.cpp.executor&quot;: &quot;Run&quot;,
-    &quot;C/C++ File.test_filesystem.cpp.executor&quot;: &quot;Run&quot;,
-    &quot;CMake Application.untitled.executor&quot;: &quot;Run&quot;,
-    &quot;CMake Debug.untitled.executor&quot;: &quot;Debug&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.RadMigrateCodeStyle&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.west.config.association.type.startup.service&quot;: &quot;true&quot;,
-    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
-    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/ferra/CLionProjects/untitled/main.cpp&quot;,
-    &quot;org.rust.first.attach.projects&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;editor.preferences.tabs&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "C/C++ File.17_question_EGE.cpp.executor": "Run",
+    "C/C++ File.Ege_num_25_type_two.cpp.executor": "Run",
+    "C/C++ File.Ege_number24_two.cpp.executor": "Run",
+    "C/C++ File.Ege_number_24.cpp.executor": "Run",
+    "C/C++ File.Ege_number_25.cpp.executor": "Run",
+    "C/C++ File.Question_17_two.cpp.executor": "Run",
+    "C/C++ File.The_TwoWeekStuding.cpp.executor": "Run",
+    "C/C++ File.main.cpp.executor": "Run",
+    "C/C++ File.test_filesystem.cpp.executor": "Run",
+    "CMake Application.untitled.executor": "Run",
+    "CMake Debug.untitled.executor": "Debug",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "RunOnceActivity.west.config.association.type.startup.service": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/ferra/CLionProjects/untitled/main.cpp",
+    "org.rust.first.attach.projects": "true",
+    "settings.editor.selected.configurable": "vcs.Git",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
+  <component name="Push.Settings">
+    <option name="SHOW_DETAILS_PANEL" value="false" />
+  </component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\ferra\CLionProjects\untitled" />
@@ -237,7 +248,7 @@
       <workItem from="1783670417179" duration="18000" />
       <workItem from="1783680516244" duration="32000" />
       <workItem from="1783693539501" duration="3000" />
-      <workItem from="1783848575671" duration="2990000" />
+      <workItem from="1783848575671" duration="5011000" />
     </task>
     <servers />
   </component>
