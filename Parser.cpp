@@ -1,0 +1,52 @@
+//
+// Created by ferra on 07.07.2026.
+//
+
+#include "Parser.hpp"
+#include "Dispatcher.hpp"
+#include <string>
+#include <iostream>
+
+
+
+void run_parser() {
+    system("chcp 65001");
+    std::cout << "Welcome to DanyaOS 2.0!" << std::endl;
+
+    std::string input;
+    std::string command;
+    std::string arg;
+
+    while (true) {
+
+        input.clear();
+        command.clear();
+        arg.clear();
+
+        bool space_is_found = false;
+        int space_position = 0;
+
+        std::cout << "Enter command: ";
+        std::getline(std::cin, input);
+
+        for (int i = 0; i < input.length(); i++) {
+            if (input[i] == ' ') {
+                space_is_found = true;
+                space_position = i;
+            } else {
+                command += input[i];
+            }
+            if (space_is_found) {break;}
+        }
+
+        if (space_is_found) {
+            for (int i = space_position+1; i < input.length(); i++) {
+                arg += input[i];
+            }
+        }
+
+        if (Execute_command(command, arg)) {
+            break;
+        }
+    }
+}

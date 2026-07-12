@@ -1,0 +1,10 @@
+# ninja log v7
+4	728	8053166135053037	CMakeFiles/untitled.dir/main.cpp.obj	1c0943f0630e00b5
+30	1358	8055520029242809	CMakeFiles/untitled.dir/Parser.cpp.obj	54d513544ec69213
+47	1441	8055520029414950	CMakeFiles/untitled.dir/Dispatcher.cpp.obj	ea85d2c80045c393
+11	981	8053166135133056	CMakeFiles/untitled.dir/Registry.cpp.obj	829fa369d1a38539
+1224	1485	8055521851936351	untitled.exe	c406b9ef0ef8decf
+10	1223	8055521839800160	CMakeFiles/untitled.dir/Nuclear.cpp.obj	f1ac998aa6b57143
+48	1263	8055553576732048	CMakeFiles/untitled.dir/Kernel.cpp.obj	c16d0af23a63742f
+35	1448	8055553576595416	CMakeFiles/untitled.dir/Dispatcher.cpp.obj	ea85d2c80045c393
+1448	1766	8055553590735883	untitled.exe	e7f915acfe3cade9
