@@ -160,13 +160,13 @@
       </method>
     </configuration>
     <list>
-      <item itemvalue="CMake Debug.untitled" />
-      <item itemvalue="CMake Application.untitled" />
+      <item itemvalue="C/C++ File.main.cpp" />
       <item itemvalue="C/C++ File.Ege_num_25_type_two.cpp" />
       <item itemvalue="C/C++ File.Ege_number24_two.cpp" />
       <item itemvalue="C/C++ File.Ege_number_24.cpp" />
       <item itemvalue="C/C++ File.Ege_number_25.cpp" />
-      <item itemvalue="C/C++ File.main.cpp" />
+      <item itemvalue="CMake Application.untitled" />
+      <item itemvalue="CMake Debug.untitled" />
     </list>
     <recent_temporary>
       <list>
