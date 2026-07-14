@@ -16,12 +16,14 @@ void run_parser() {
     std::string input;
     std::string command;
     std::string arg;
+    std::string arg2;
 
     while (true) {
 
         input.clear();
         command.clear();
         arg.clear();
+        arg2.clear();
 
         bool space_is_found = false;
         int space_position = 0;
@@ -40,12 +42,24 @@ void run_parser() {
         }
 
         if (space_is_found) {
+            space_is_found = false;
             for (int i = space_position+1; i < input.length(); i++) {
+                if (input[i] == ' ') {
+                    space_position = i;
+                    space_is_found = true;
+                    break;
+                }
                 arg += input[i];
             }
         }
 
-        if (Execute_command(command, arg)) {
+        if (space_is_found) {
+            for (int i = space_position+1; i < input.length(); i++) {
+                arg2 += input[i];
+            }
+        }
+
+        if (Execute_command(command, arg, arg2)) {
             break;
         }
     }

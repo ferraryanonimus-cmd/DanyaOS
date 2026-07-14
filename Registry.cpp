@@ -10,4 +10,11 @@ void init_commands() {
 
     commands["очистить"] = Registry(2, "Очищает окно терминала от выведенного текста");
     commands["clear"] = Registry(2, "Clears the terminal window from the output text");
+
+    commands["create"] = Registry(3, "create a new object");
+    commands["создать"] = Registry(3, "создаёт новый объект");
+}
+
+void init_objects() {
+    objects["file"] = 1;
 }

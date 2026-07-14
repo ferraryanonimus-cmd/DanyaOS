@@ -1,10 +1,16 @@
 # ninja log v7
 4	728	8053166135053037	CMakeFiles/untitled.dir/main.cpp.obj	1c0943f0630e00b5
 30	1358	8055520029242809	CMakeFiles/untitled.dir/Parser.cpp.obj	54d513544ec69213
-47	1441	8055520029414950	CMakeFiles/untitled.dir/Dispatcher.cpp.obj	ea85d2c80045c393
+23	882	8055589042513481	CMakeFiles/untitled.dir/Dispatcher.cpp.obj	ea85d2c80045c393
 11	981	8053166135133056	CMakeFiles/untitled.dir/Registry.cpp.obj	829fa369d1a38539
-1224	1485	8055521851936351	untitled.exe	c406b9ef0ef8decf
+5	434	8055593288345299	untitled.exe	e5e84473446496e5
 10	1223	8055521839800160	CMakeFiles/untitled.dir/Nuclear.cpp.obj	f1ac998aa6b57143
 48	1263	8055553576732048	CMakeFiles/untitled.dir/Kernel.cpp.obj	c16d0af23a63742f
-35	1448	8055553576595416	CMakeFiles/untitled.dir/Dispatcher.cpp.obj	ea85d2c80045c393
-1448	1766	8055553590735883	untitled.exe	e7f915acfe3cade9
+16	302	8057357424062041	build.ninja	1872720748f45ba
+16	302	8057357423912473	C:/Users/ferra/CLionProjects/untitled/cmake-build-release/cmake_install.cmake	1872720748f45ba
+11	1602	8057401148877886	CMakeFiles/untitled.dir/main.cpp.obj	1c0943f0630e00b5
+31	1620	8057401149083031	CMakeFiles/untitled.dir/Parser.cpp.obj	54d513544ec69213
+39	1875	8057401149168220	CMakeFiles/untitled.dir/Dispatcher.cpp.obj	ea85d2c80045c393
+23	2154	8057401148997865	CMakeFiles/untitled.dir/Registry.cpp.obj	829fa369d1a38539
+49	2176	8057401149258566	CMakeFiles/untitled.dir/Kernel.cpp.obj	c16d0af23a63742f
+2176	2883	8057401170530679	untitled.exe	e5e84473446496e5

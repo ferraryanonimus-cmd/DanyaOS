@@ -100,6 +100,7 @@ build CMakeFiles/untitled.dir/Kernel.cpp.obj: CXX_COMPILER__untitled_unscanned_R
 build untitled.exe: CXX_EXECUTABLE_LINKER__untitled_Release CMakeFiles/untitled.dir/main.cpp.obj CMakeFiles/untitled.dir/Registry.cpp.obj CMakeFiles/untitled.dir/Parser.cpp.obj CMakeFiles/untitled.dir/Dispatcher.cpp.obj CMakeFiles/untitled.dir/Kernel.cpp.obj
   CONFIG = Release
   FLAGS = -O3 -DNDEBUG
+  LINK_FLAGS = -static -static-libgcc -static-libstdc++ -lwinpthread
   LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\untitled.dir
   POST_BUILD = cd .

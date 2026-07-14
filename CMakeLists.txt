@@ -14,3 +14,7 @@ add_executable(untitled
         Kernel.hpp
         Kernel.cpp
 )
+
+if(WIN32)
+    set(CMAKE_EXE_LINKER_FLAGS "${CMAKE_EXE_LINKER_FLAGS} -static -static-libgcc -static-libstdc++ -lwinpthread")
+endif()

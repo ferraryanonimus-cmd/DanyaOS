@@ -8,8 +8,9 @@
 #include <iostream>
 
 
-bool Execute_command(const std::string& command, const std::string& argument) {
+bool Execute_command(const std::string& command, const std::string& argument, const std::string& argument2) {
     auto it = commands.find(command);
+    auto it2 = objects.find(argument);
 
     if (it == commands.end()) {
         std::cout << "Command not found: " << command << std::endl;
@@ -23,6 +24,15 @@ bool Execute_command(const std::string& command, const std::string& argument) {
             case 2:
                 if (!clear()) std::cout << "Failed to execute command: " << command << std::endl;
                 return false;
+            case 3:
+                switch (it2->second) {
+                case 1:
+                        if (create_file(argument2) == 1) std::cout << "this file already exists." << std::endl;
+                        if (create_file(argument2) == 2) std::cout << "Failed to create file: " << std::endl;
+                        return false;
+                    default:
+                        return false;
+                }
             default:
                 return false;
         }

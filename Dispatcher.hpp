@@ -5,4 +5,4 @@
 #pragma once
 #include <string>
 
-bool Execute_command(const std::string& command, const std::string& argument);
+bool Execute_command(const std::string& command, const std::string& argument, const std::string& argument2);

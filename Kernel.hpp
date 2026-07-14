@@ -5,3 +5,4 @@
 #pragma once
 
 bool clear();
+short create_file(const std::string& file_name);

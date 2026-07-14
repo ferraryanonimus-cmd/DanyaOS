@@ -6,8 +6,10 @@
 
 #include <string>
 #include <map>
+#include <unordered_map>
 
 void init_commands();
+void init_objects();
 
 struct Registry {
     int id; std::string description;
@@ -17,3 +19,4 @@ struct Registry {
 }; // Ссылка весит 8 байт, поэтому конструктор берёт Id без ссылки. (int весит 4 байт).
 
 inline std::map<std::string, Registry> commands;
+inline std::unordered_map<std::string, short> objects;

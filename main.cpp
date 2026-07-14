@@ -7,6 +7,8 @@
 
 int main() {
     init_commands();
+    init_objects();
+
     run_parser();
 
     return 0;
