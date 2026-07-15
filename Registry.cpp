@@ -13,6 +13,10 @@ void init_commands() {
 
     commands["create"] = Registry(3, "create a new object");
     commands["создать"] = Registry(3, "создаёт новый объект");
+
+    commands["remove"] = Registry(4, "delete a object");
+    commands["delete"] = Registry(4, "delete a object");
+    commands["удалить"] = Registry(4, "удаляет объект");
 }
 
 void init_objects() {

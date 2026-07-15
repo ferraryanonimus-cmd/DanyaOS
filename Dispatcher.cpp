@@ -30,7 +30,17 @@ bool Execute_command(const std::string& command, const std::string& argument, co
                         if (create_file(argument2) == 1) std::cout << "this file already exists." << std::endl;
                         if (create_file(argument2) == 2) std::cout << "Failed to create file: " << std::endl;
                         return false;
-                    default:
+                default:
+                        return false;
+                }
+            case 4:
+                switch (it2->second) {
+                case 1:
+                        if (remove_file(argument2) == 1) std::cout << "this file already exists." << std::endl;
+                        if (remove_file(argument2) == 2) std::cout << "Error: Access denied. Directory traversal is not allowed." << std::endl;
+                        if (remove_file(argument2) == 3) std::cout << "Failed to remove file: " << argument2 << std::endl;
+                        return false;
+                default:
                         return false;
                 }
             default:

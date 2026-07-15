@@ -22,3 +22,11 @@ short create_file(const std::string& file_name) {
     file.close();
     return 0;
 }
+
+short remove_file(const std::string& file_name) {
+    if (file_name.find("../") != std::string::npos) return 2;
+    if (!std::filesystem::exists(file_name)) return 1;
+
+    if (std::filesystem::remove(file_name)) return 0;
+    else return 3;
+}

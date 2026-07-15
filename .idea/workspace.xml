@@ -30,9 +30,11 @@
   <component name="ChangeListManager">
     <list default="true" id="76d8da44-df8f-415a-be6b-be54ece898b0" name="Changes" comment="Clean project: remove binaries again">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cmake-build-release/.ninja_log" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-release/.ninja_log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Dispatcher.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Dispatcher.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kernel.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Kernel.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kernel.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/Kernel.hpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Registry.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Registry.cpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/cmake-build-release/Testing/Temporary/LastTest.log" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-release/Testing/Temporary/LastTest.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cmake-build-release/untitled.exe" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-release/untitled.exe" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -50,6 +52,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;ferraryanonimus-cmd&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/ferraryanonimus-cmd/DanyaOS&quot;,
+    &quot;accountId&quot;: &quot;708f037d-0a5d-4973-9dba-bb61975a7e9e&quot;
+  }
+}</component>
   <component name="MacroExpansionManager">
     <option name="directoryName" value="UVHhrgcD" />
   </component>
@@ -249,7 +263,9 @@
       <workItem from="1783848575671" duration="6333000" />
       <workItem from="1783857241893" duration="15000" />
       <workItem from="1784032535648" duration="5919000" />
-      <workItem from="1784040356239" duration="15000" />
+      <workItem from="1784040356239" duration="239000" />
+      <workItem from="1784046641173" duration="13000" />
+      <workItem from="1784107385557" duration="1492000" />
     </task>
     <task id="LOCAL-00001" summary="Clean project: remove binaries">
       <option name="closed" value="true" />
