@@ -8,6 +8,11 @@
 #include <filesystem>
 #include <string>
 
+struct Read_Result {
+    short status;
+    std::string content;
+};
+
 bool clear() {
     return system("cls") == 0;
 }
@@ -29,4 +34,19 @@ short remove_file(const std::string& file_name) {
 
     if (std::filesystem::remove(file_name)) return 0;
     else return 3;
+}
+
+Read_Result read_file(const std::string& file_name) {
+    if (!std::filesystem::exists(file_name)) return {1};
+    if (file_name.find("../") != std::string::npos) return {2};
+
+    std::ifstream file(file_name);
+    if (!file.is_open()) return {3};
+
+    std::string line;
+    std::string content;
+    while (std::getline(file, line)) {
+        content += line + "\n";
+    }
+    return {0, content};
 }

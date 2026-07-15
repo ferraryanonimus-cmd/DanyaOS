@@ -17,6 +17,9 @@ void init_commands() {
     commands["remove"] = Registry(4, "delete a object");
     commands["delete"] = Registry(4, "delete a object");
     commands["удалить"] = Registry(4, "удаляет объект");
+
+    commands["read"] = Registry(5, "read a file");
+    commands["прочитать"] = Registry(5, "возвращает содержимое файла");
 }
 
 void init_objects() {

@@ -6,6 +6,12 @@
 
 #include <string>
 
+struct Read_Result {
+    short status;
+    std::string content;
+};
+
 bool clear();
 short create_file(const std::string& file_name);
 short remove_file(const std::string& file_name);
+Read_Result read_file(const std::string& file_name);
