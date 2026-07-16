@@ -20,6 +20,10 @@ void init_commands() {
 
     commands["read"] = Registry(5, "read a file");
     commands["прочитать"] = Registry(5, "возвращает содержимое файла");
+
+    commands["перезаписать"] = Registry(6, "перезаписывает содержимое файла");
+    commands["overwrite"] = Registry(6, "overwrite a file");
+
 }
 
 void init_objects() {
