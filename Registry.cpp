@@ -23,7 +23,6 @@ void init_commands() {
 
     commands["перезаписать"] = Registry(6, "перезаписывает содержимое файла");
     commands["overwrite"] = Registry(6, "overwrite a file");
-
 }
 
 void init_objects() {

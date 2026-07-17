@@ -64,6 +64,33 @@ bool Execute_command(const std::string& command, const std::string& argument, co
                 default:
                         return false;
                 }
+            case 6:
+                switch (it2->second) {
+                case 1: {
+                    std::string content;
+                    std::string line;
+
+                    std::cout << "Enter the text (finish with 'end'): " << std::endl;
+                    for (;;) {
+                        std::getline(std::cin, line);
+                        if (line == "end" || line == "конец") break;
+                        content += line + "\n";
+                    }
+                    short result = rewrite_file(argument2, content);
+                    if (result == 1) {
+                        std::cout << "Security error: Usage of '../' in path is forbidden.\n";
+                    } else if (result == 2) {
+                        std::cout << "Error: The specified file does not exist.\n";
+                    } else if (result == 3) {
+                        std::cout << "Error: Failed to open the file (insufficient permissions or file in use).\n";
+                    } else if (result == 4) {
+                        std::cout << "I/O error: Failed to write data to the stream.\n";
+                    }
+                    return false;
+                }
+                default:
+                        return false;
+                }
             default:
                 return false;
         }
