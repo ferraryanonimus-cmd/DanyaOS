@@ -34,11 +34,6 @@
       <change beforePath="$PROJECT_DIR$/Kernel.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Kernel.cpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Kernel.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/Kernel.hpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Registry.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Registry.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cmake-build-release/.ninja_deps" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-release/.ninja_deps" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cmake-build-release/.ninja_log" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-release/.ninja_log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cmake-build-release/CMakeFiles/untitled.dir/Dispatcher.cpp.obj" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-release/CMakeFiles/untitled.dir/Dispatcher.cpp.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cmake-build-release/CMakeFiles/untitled.dir/Kernel.cpp.obj" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-release/CMakeFiles/untitled.dir/Kernel.cpp.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cmake-build-release/CMakeFiles/untitled.dir/Registry.cpp.obj" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-release/CMakeFiles/untitled.dir/Registry.cpp.obj" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/cmake-build-release/Testing/Temporary/LastTest.log" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-release/Testing/Temporary/LastTest.log" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -179,13 +174,13 @@
       </method>
     </configuration>
     <list>
-      <item itemvalue="CMake Debug.untitled" />
-      <item itemvalue="CMake Application.untitled" />
+      <item itemvalue="C/C++ File.main.cpp" />
       <item itemvalue="C/C++ File.Ege_num_25_type_two.cpp" />
       <item itemvalue="C/C++ File.Ege_number24_two.cpp" />
       <item itemvalue="C/C++ File.Ege_number_24.cpp" />
       <item itemvalue="C/C++ File.Ege_number_25.cpp" />
-      <item itemvalue="C/C++ File.main.cpp" />
+      <item itemvalue="CMake Application.untitled" />
+      <item itemvalue="CMake Debug.untitled" />
     </list>
     <recent_temporary>
       <list>
@@ -278,7 +273,9 @@
       <workItem from="1784219456504" duration="262000" />
       <workItem from="1784224379216" duration="599000" />
       <workItem from="1784300335134" duration="2211000" />
-      <workItem from="1784303151912" duration="7000" />
+      <workItem from="1784303151912" duration="245000" />
+      <workItem from="1784367838680" duration="80000" />
+      <workItem from="1784402088205" duration="952000" />
     </task>
     <task id="LOCAL-00001" summary="Clean project: remove binaries">
       <option name="closed" value="true" />

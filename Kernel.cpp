@@ -58,6 +58,22 @@ short rewrite_file(const std::string& file_name, const std::string& content) {
     std::ofstream file(file_name);
     if (!file.is_open()) return 3;
 
-    if (file << content) return 0;
+    if (file << content) {
+        file.close();
+        return 0;
+    }
     else return 4;
+}
+
+short append_file(const std::string& file_name, const std::string& content) {
+    if (file_name.find("../") != std::string::npos) return 1;
+    if (!std::filesystem::exists(file_name)) return 2;
+
+    std::ofstream file(file_name, std::ios::app);
+    if (!file.is_open()) return 3;
+
+    if (file << content << std::endl) {
+        file.close();
+        return 0;
+    } else return 4;
 }

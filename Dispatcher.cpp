@@ -91,6 +91,38 @@ bool Execute_command(const std::string& command, const std::string& argument, co
                 default:
                         return false;
                 }
+            case 7:
+                switch (it2->second) {
+                case 1: {
+                    std::string content;
+                    std::string line;
+
+                    std::cout << "Enter the text (finish with 'end'): " << std::endl;
+                    for (;;) {
+                        std::getline(std::cin, line);
+                        if (line == "end" || line == "конец") break;
+                        content += line + "\n";
+                    }
+
+                    short result = append_file(argument2, content);
+                    if (result == 1) {
+                        std::cout << "ERROR: Access denied. Using '../' is not allowed." << std::endl;
+                    }
+                    else if (result == 2) {
+                        std::cout << "ERROR: File not found. The append command requires an existing file." << std::endl;
+                    }
+                    else if (result == 3) {
+                        std::cout << "ERROR: Failed to open the file. It might be in use or lack permissions." << std::endl;
+                    }
+                    else if (result == 4) {
+                        std::cout << "ERROR: Critical error while writing data to the disk." << std::endl;
+                    }
+
+                    return false;
+                }
+                default:
+                        return false;
+                }
             default:
                 return false;
         }

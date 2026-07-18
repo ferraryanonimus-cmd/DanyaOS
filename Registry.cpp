@@ -23,6 +23,9 @@ void init_commands() {
 
     commands["перезаписать"] = Registry(6, "перезаписывает содержимое файла");
     commands["overwrite"] = Registry(6, "overwrite a file");
+
+    commands["append"] = Registry(7, "append text to a file");
+    commands["дописать"] = Registry(7, "записывает новую строку в конец файла");
 }
 
 void init_objects() {
