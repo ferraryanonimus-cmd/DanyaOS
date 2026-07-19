@@ -17,3 +17,4 @@ short remove_file(const std::string& file_name);
 Read_Result read_file(const std::string& file_name);
 short rewrite_file(const std::string& file_name, const std::string& content);
 short append_file(const std::string& file_name, const std::string& content);
+Read_Result files_list();

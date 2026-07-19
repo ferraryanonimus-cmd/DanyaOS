@@ -123,6 +123,11 @@ bool Execute_command(const std::string& command, const std::string& argument, co
                 default:
                         return false;
                 }
+            case 8: {
+                Read_Result result = files_list();
+                if (result.status == 1) std::cout << "Error: Failed to list directory contents." << std::endl;
+                else std::cout << result.content << std::endl;
+            }
             default:
                 return false;
         }

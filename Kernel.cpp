@@ -77,3 +77,21 @@ short append_file(const std::string& file_name, const std::string& content) {
         return 0;
     } else return 4;
 }
+
+Read_Result files_list() {
+    try {
+        std::string content;
+        std::filesystem::path dir = std::filesystem::current_path();
+
+        for (const auto& entry : std::filesystem::directory_iterator(dir)) {
+            if (entry.is_directory()) {
+                content += "[Directory] " + entry.path().filename().string() + "\n";
+            } else {
+                content += "[File] " + entry.path().filename().string() + "\n";
+            }
+        }
+        return {0, content};
+    } catch (...) {
+        return {1};
+    }
+}
