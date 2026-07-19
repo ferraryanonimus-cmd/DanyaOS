@@ -26,6 +26,9 @@ void init_commands() {
 
     commands["append"] = Registry(7, "append text to a file");
     commands["дописать"] = Registry(7, "записывает новую строку в конец файла");
+
+    commands["list"] = Registry(8, "list of files, directories");
+    commands["список"] = Registry(8, "Выводит список файлов, папок");
 }
 
 void init_objects() {
