@@ -28,9 +28,11 @@ void init_commands() {
     commands["дописать"] = Registry(7, "записывает новую строку в конец файла");
 
     commands["list"] = Registry(8, "list of files, directories");
+    commands["ls"] = Registry(8, "list of files, directories");
     commands["список"] = Registry(8, "Выводит список файлов, папок");
 }
 
 void init_objects() {
     objects["file"] = 1;
+    objects["dir"] = 2;
 }

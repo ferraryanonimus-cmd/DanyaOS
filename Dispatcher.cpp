@@ -3,6 +3,9 @@
 //
 
 #include "Dispatcher.hpp"
+
+#include <filesystem>
+
 #include "Registry.hpp"
 #include "Kernel.hpp"
 #include <iostream>
@@ -36,6 +39,14 @@ bool Execute_command(const std::string& command, const std::string& argument, co
                     if (result == 2) std::cout << "Failed to create file: " << std::endl;
                     return false;
                 }
+                case 2: {
+                    short result = create_dir(argument2);
+                    if (result == 1) std::cout << "Error: Directory already exists." << std::endl;
+                    if (result == 2) std::cout << "Error: Failed to create directory." << std::endl;
+                    if (result == 3) std::cout << "Error: Verification failed (directory was not created)." << std::endl;
+                    if (result == 4) std::cout << "Error: Invalid characters in directory name." << std::endl;
+                    return false;
+                }
                 default:
                         return false;
                 }
@@ -46,6 +57,13 @@ bool Execute_command(const std::string& command, const std::string& argument, co
                     if (result == 1) std::cout << "File does not exist." << std::endl;
                     if (result == 2) std::cout << "Error: Access denied. Directory traversal is not allowed." << std::endl;
                     if (result == 3) std::cout << "Failed to remove file: " << argument2 << std::endl;
+                    return false;
+                }
+                case 2: {
+                    short result = remove_file(argument2);
+                    if (result == 1) std::cout << "dir does not exist." << std::endl;
+                    if (result == 2) std::cout << "Error: Access denied. Directory traversal is not allowed." << std::endl;
+                    if (result == 3) std::cout << "Failed to remove dir: " << argument2 << std::endl;
                     return false;
                 }
                 default:

@@ -28,11 +28,21 @@ short create_file(const std::string& file_name) {
     return 0;
 }
 
+short create_dir(const std::string& dir_name) {
+    if (dir_name.find_first_of("\\/:*?\"<>|") != std::string::npos) return 4;
+
+    if (std::filesystem::exists(dir_name)) return 1;
+    if (!std::filesystem::create_directory(dir_name)) return 2;
+    if (!std::filesystem::exists(dir_name)) return 3;
+
+    return 0;
+}
+
 short remove_file(const std::string& file_name) {
     if (file_name.find("../") != std::string::npos) return 2;
     if (!std::filesystem::exists(file_name)) return 1;
 
-    if (std::filesystem::remove(file_name)) return 0;
+    if (std::filesystem::remove_all(file_name)) return 0;
     else return 3;
 }
 

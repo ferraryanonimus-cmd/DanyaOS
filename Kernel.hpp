@@ -13,6 +13,7 @@ struct Read_Result {
 
 bool clear();
 short create_file(const std::string& file_name);
+short create_dir(const std::string& dir_name);
 short remove_file(const std::string& file_name);
 Read_Result read_file(const std::string& file_name);
 short rewrite_file(const std::string& file_name, const std::string& content);
