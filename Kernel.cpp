@@ -105,3 +105,20 @@ Read_Result files_list() {
         return {1};
     }
 }
+
+short move_object(const std::string& object_name, const std::string& path) {
+    try {
+        if (!std::filesystem::exists(object_name)) return 1;
+        if (object_name.find("../") != std::string::npos) return 2;
+        if (!std::filesystem::exists(path)) return 3;
+        if (path.find("../") != std::string::npos) return 4;
+        if (!std::filesystem::is_directory(path)) return 5;
+
+        std::filesystem::rename(object_name, std::filesystem::path(path) / std::filesystem::path(object_name).filename());
+        return 0;
+    }
+
+    catch (...) {
+        return 6;
+    }
+}

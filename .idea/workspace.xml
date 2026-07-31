@@ -33,13 +33,11 @@
       <change beforePath="$PROJECT_DIR$/Dispatcher.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Dispatcher.cpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Kernel.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Kernel.cpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Kernel.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/Kernel.hpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Parser.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Parser.cpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Registry.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Registry.cpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/cmake-build-release/.ninja_deps" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-release/.ninja_deps" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/cmake-build-release/.ninja_log" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-release/.ninja_log" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/cmake-build-release/CMakeFiles/untitled.dir/Dispatcher.cpp.obj" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-release/CMakeFiles/untitled.dir/Dispatcher.cpp.obj" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/cmake-build-release/CMakeFiles/untitled.dir/Kernel.cpp.obj" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-release/CMakeFiles/untitled.dir/Kernel.cpp.obj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cmake-build-release/CMakeFiles/untitled.dir/Parser.cpp.obj" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-release/CMakeFiles/untitled.dir/Parser.cpp.obj" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/cmake-build-release/CMakeFiles/untitled.dir/Registry.cpp.obj" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-release/CMakeFiles/untitled.dir/Registry.cpp.obj" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/cmake-build-release/Testing/Temporary/LastTest.log" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-release/Testing/Temporary/LastTest.log" afterDir="false" />
     </list>
@@ -288,7 +286,13 @@
       <workItem from="1784462701592" duration="2281000" />
       <workItem from="1784465365245" duration="459000" />
       <workItem from="1784470681972" duration="12000" />
-      <workItem from="1785168583533" duration="1368000" />
+      <workItem from="1785168583533" duration="1908000" />
+      <workItem from="1785255503881" duration="254000" />
+      <workItem from="1785350459735" duration="1024000" />
+      <workItem from="1785410265567" duration="10000" />
+      <workItem from="1785481314148" duration="204000" />
+      <workItem from="1785481759743" duration="11000" />
+      <workItem from="1785502686132" duration="907000" />
     </task>
     <task id="LOCAL-00001" summary="Clean project: remove binaries">
       <option name="closed" value="true" />

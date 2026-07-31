@@ -14,10 +14,12 @@
 bool Execute_command(const std::string& command, const std::string& argument, const std::string& argument2) {
     auto it = commands.find(command);
     auto it2 = objects.find(argument);
-    if (it2 == objects.end()) {
-        std::cout << "Unknown object: " << argument << std::endl;
+    if (it->second.id != 9 && it->second.id != 8 && it->second.id != 1 && it->second.id != 2) {
+        if (it2 == objects.end()) {
+            std::cout << "Unknown object: " << argument << std::endl;
+            return false;
+        }
     }
-
 
     if (it == commands.end()) {
         std::cout << "Command not found: " << command << std::endl;
@@ -145,6 +147,29 @@ bool Execute_command(const std::string& command, const std::string& argument, co
                 Read_Result result = files_list();
                 if (result.status == 1) std::cout << "Error: Failed to list directory contents." << std::endl;
                 else std::cout << result.content << std::endl;
+                return false;
+            }
+            case 9: {
+                short result = move_object(argument, argument2);
+                if (result == 1) {
+                    std::cout << "ERROR: Source object not found." << std::endl;
+                }
+                else if (result == 2) {
+                    std::cout << "ERROR: Access denied. Using '../' in source path is not allowed." << std::endl;
+                }
+                else if (result == 3) {
+                    std::cout << "ERROR: Destination path not found." << std::endl;
+                }
+                else if (result == 4) {
+                    std::cout << "ERROR: Access denied. Using '../' in destination path is not allowed." << std::endl;
+                }
+                else if (result == 5) {
+                    std::cout << "ERROR: Destination must be a valid directory." << std::endl;
+                }
+                else if (result == 6) {
+                    std::cout << "ERROR: Failed to move object. Check permissions or cross-drive limitations." << std::endl;
+                }
+                return false;
             }
             default:
                 return false;

@@ -30,6 +30,9 @@ void init_commands() {
     commands["list"] = Registry(8, "list of files, directories");
     commands["ls"] = Registry(8, "list of files, directories");
     commands["список"] = Registry(8, "Выводит список файлов, папок");
+
+    commands["move"] = Registry(9, "move a file or dir to a directory");
+    commands["переместить"] = Registry(9, "Перемещает файл или папку в папку");
 }
 
 void init_objects() {
