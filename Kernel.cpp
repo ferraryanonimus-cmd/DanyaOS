@@ -7,6 +7,15 @@
 #include <fstream>
 #include <filesystem>
 #include <string>
+#include <windows.h>
+
+LRESULT CALLBACK WindowProc(HWND hwnd, UINT uMsg, WPARAM wParam, LPARAM lParam) {
+    if (uMsg == WM_DESTROY) { // Если пользователь нажал на крестик
+        PostQuitMessage(0);
+        return 0;
+    }
+    return DefWindowProc(hwnd, uMsg, wParam, lParam); // Стандартное поведение для всего остального
+}
 
 struct Read_Result {
     short status;
@@ -120,5 +129,25 @@ short move_object(const std::string& object_name, const std::string& path) {
 
     catch (...) {
         return 6;
+    }
+}
+
+void create_window(const std::string& window_name) {
+    WNDCLASS wc = {};
+    wc.lpfnWndProc = WindowProc;
+    wc.lpszClassName = "DAnyaOS_Window";
+    RegisterClass(&wc);
+
+    HWND hwnd = CreateWindowEx(
+    0, "DAnyaOS_Window", window_name.c_str(),
+    WS_OVERLAPPEDWINDOW,
+    CW_USEDEFAULT, CW_USEDEFAULT, 500, 350,
+    nullptr, nullptr, nullptr, nullptr
+    );
+    ShowWindow(hwnd, SW_SHOW);
+    MSG msg = {};
+    while (GetMessage(&msg, nullptr, 0, 0)) {
+        TranslateMessage(&msg);
+        DispatchMessage(&msg);
     }
 }

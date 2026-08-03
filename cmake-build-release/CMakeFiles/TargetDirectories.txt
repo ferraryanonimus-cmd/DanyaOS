@@ -1,3 +1,5 @@
 C:/Users/ferra/CLionProjects/untitled/cmake-build-release/CMakeFiles/untitled.dir
+C:/Users/ferra/CLionProjects/untitled/cmake-build-release/CMakeFiles/package.dir
+C:/Users/ferra/CLionProjects/untitled/cmake-build-release/CMakeFiles/package_source.dir
 C:/Users/ferra/CLionProjects/untitled/cmake-build-release/CMakeFiles/edit_cache.dir
 C:/Users/ferra/CLionProjects/untitled/cmake-build-release/CMakeFiles/rebuild_cache.dir

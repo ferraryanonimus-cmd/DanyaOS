@@ -9,23 +9,22 @@
 #include "Registry.hpp"
 #include "Kernel.hpp"
 #include <iostream>
-
+#include <thread>
 
 bool Execute_command(const std::string& command, const std::string& argument, const std::string& argument2) {
     auto it = commands.find(command);
     auto it2 = objects.find(argument);
-    if (it->second.id != 9 && it->second.id != 8 && it->second.id != 1 && it->second.id != 2) {
-        if (it2 == objects.end()) {
-            std::cout << "Unknown object: " << argument << std::endl;
-            return false;
-        }
-    }
 
     if (it == commands.end()) {
         std::cout << "Command not found: " << command << std::endl;
         return false;
     } else {
-
+        if (it->second.id != 9 && it->second.id != 8 && it->second.id != 1 && it->second.id != 2) {
+            if (it2 == objects.end()) {
+                std::cout << "Unknown object: " << argument << std::endl;
+                return false;
+            }
+        }
         switch (it->second.id) {
             case 1:
                 std::cout << "logging out..." << std::endl;
@@ -47,6 +46,9 @@ bool Execute_command(const std::string& command, const std::string& argument, co
                     if (result == 2) std::cout << "Error: Failed to create directory." << std::endl;
                     if (result == 3) std::cout << "Error: Verification failed (directory was not created)." << std::endl;
                     if (result == 4) std::cout << "Error: Invalid characters in directory name." << std::endl;
+                    return false;
+                } case 3: {
+                    std::thread(create_window, argument2).detach();
                     return false;
                 }
                 default:

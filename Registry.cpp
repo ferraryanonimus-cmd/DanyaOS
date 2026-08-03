@@ -38,4 +38,5 @@ void init_commands() {
 void init_objects() {
     objects["file"] = 1;
     objects["dir"] = 2;
+    objects["window"] = 3;
 }
