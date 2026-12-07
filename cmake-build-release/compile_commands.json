@@ -1,32 +1,32 @@
 [
 {
-  "directory": "C:/Users/ferra/CLionProjects/untitled/cmake-build-release",
-  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\main.cpp.obj -c C:\\Users\\ferra\\CLionProjects\\untitled\\main.cpp",
-  "file": "C:/Users/ferra/CLionProjects/untitled/main.cpp",
-  "output": "C:/Users/ferra/CLionProjects/untitled/cmake-build-release/CMakeFiles/untitled.dir/main.cpp.obj"
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\main.cpp.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\main.cpp",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/main.cpp",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/untitled.dir/main.cpp.obj"
 },
 {
-  "directory": "C:/Users/ferra/CLionProjects/untitled/cmake-build-release",
-  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\Registry.cpp.obj -c C:\\Users\\ferra\\CLionProjects\\untitled\\Registry.cpp",
-  "file": "C:/Users/ferra/CLionProjects/untitled/Registry.cpp",
-  "output": "C:/Users/ferra/CLionProjects/untitled/cmake-build-release/CMakeFiles/untitled.dir/Registry.cpp.obj"
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\Registry.cpp.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\Registry.cpp",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/Registry.cpp",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/untitled.dir/Registry.cpp.obj"
 },
 {
-  "directory": "C:/Users/ferra/CLionProjects/untitled/cmake-build-release",
-  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\Parser.cpp.obj -c C:\\Users\\ferra\\CLionProjects\\untitled\\Parser.cpp",
-  "file": "C:/Users/ferra/CLionProjects/untitled/Parser.cpp",
-  "output": "C:/Users/ferra/CLionProjects/untitled/cmake-build-release/CMakeFiles/untitled.dir/Parser.cpp.obj"
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\Parser.cpp.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\Parser.cpp",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/Parser.cpp",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/untitled.dir/Parser.cpp.obj"
 },
 {
-  "directory": "C:/Users/ferra/CLionProjects/untitled/cmake-build-release",
-  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\Dispatcher.cpp.obj -c C:\\Users\\ferra\\CLionProjects\\untitled\\Dispatcher.cpp",
-  "file": "C:/Users/ferra/CLionProjects/untitled/Dispatcher.cpp",
-  "output": "C:/Users/ferra/CLionProjects/untitled/cmake-build-release/CMakeFiles/untitled.dir/Dispatcher.cpp.obj"
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\Dispatcher.cpp.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\Dispatcher.cpp",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/Dispatcher.cpp",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/untitled.dir/Dispatcher.cpp.obj"
 },
 {
-  "directory": "C:/Users/ferra/CLionProjects/untitled/cmake-build-release",
-  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\Kernel.cpp.obj -c C:\\Users\\ferra\\CLionProjects\\untitled\\Kernel.cpp",
-  "file": "C:/Users/ferra/CLionProjects/untitled/Kernel.cpp",
-  "output": "C:/Users/ferra/CLionProjects/untitled/cmake-build-release/CMakeFiles/untitled.dir/Kernel.cpp.obj"
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\Kernel.cpp.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\Kernel.cpp",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/Kernel.cpp",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/untitled.dir/Kernel.cpp.obj"
 }
 ]

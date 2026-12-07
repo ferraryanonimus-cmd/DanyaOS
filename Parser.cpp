@@ -12,7 +12,7 @@
 
 void run_parser() {
     system("chcp 65001");
-    std::cout << "Welcome to DanyaOS 2.02! (Beta 1)" << std::endl;
+    std::cout << "Welcome to DanyaOS 2.02!" << std::endl;
 
     std::string input;
     std::string command;

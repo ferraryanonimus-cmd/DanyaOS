@@ -5,7 +5,7 @@ project(untitled CXX)
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-# Главная строчка: перечисляем ВСЕ твои файлы реализации (.cpp)
+# Главная строчка: перечисляем ВСЕ файлы реализации (.cpp)
 add_executable(untitled
         main.cpp
         Registry.cpp
