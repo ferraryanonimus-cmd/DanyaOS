@@ -1,10 +1,21 @@
 # ninja log v7
 9	1539	8183526726865613	CMakeFiles/untitled.dir/main.cpp.obj	a09b3e561d816046
-18	622	8183526726955659	CMakeFiles/untitled.dir/Parser.cpp.obj	9865cce3f8e51d7e
+15	512	8183534952160364	CMakeFiles/untitled.dir/Parser.cpp.obj	9865cce3f8e51d7e
 24	1233	8183526727006171	CMakeFiles/untitled.dir/Dispatcher.cpp.obj	245c3538b8537513
 14	987	8183526726910614	CMakeFiles/untitled.dir/Registry.cpp.obj	898cea93a15784e7
-6	112	8183527223834272	untitled.exe	e7f915acfe3cade9
+11	958	8186090045214034	untitled.exe	e5e84473446496e5
 29	2486	8183526727066168	CMakeFiles/untitled.dir/Kernel.cpp.obj	6247ca24e1c92cbe
-11	279	8183529344286228	build.ninja	1872720748f45ba
-4	156	8183529344286228	build.ninja	9bd02b8e74aa953c
-4	156	8183529344286228	C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/cmake_install.cmake	9bd02b8e74aa953c
+23	274	8186097785866042	build.ninja	9bd02b8e74aa953c
+23	274	8186097785808503	C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/cmake_install.cmake	9bd02b8e74aa953c
+25	901	8186120307899206	CMakeFiles/untitled.dir/CMD_manager.cpp.obj	beb9678fe30bf4fb
+18	1085	8186120307815995	CMakeFiles/untitled.dir/Parser.cpp.obj	9865cce3f8e51d7e
+6	895	8186122953734383	CMakeFiles/untitled.dir/Parser.cpp.obj	9865cce3f8e51d7e
+896	1418	8186122962634281	untitled.exe	29b680aedd150a2b
+8	833	8186133404252447	CMakeFiles/untitled.dir/Parser.cpp.obj	9865cce3f8e51d7e
+14	1691	8186133404308526	CMakeFiles/untitled.dir/Dispatcher.cpp.obj	245c3538b8537513
+21	3282	8186133404380023	CMakeFiles/untitled.dir/Kernel.cpp.obj	6247ca24e1c92cbe
+3282	3768	8186133436993395	untitled.exe	29b680aedd150a2b
+8	1616	8186134756848395	CMakeFiles/untitled.dir/Registry.cpp.obj	898cea93a15784e7
+1617	2126	8186134772945705	untitled.exe	29b680aedd150a2b
+7	855	8186138022318059	CMakeFiles/untitled.dir/Parser.cpp.obj	9865cce3f8e51d7e
+855	1371	8186138030792703	untitled.exe	29b680aedd150a2b

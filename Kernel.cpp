@@ -7,8 +7,10 @@
 #include <fstream>
 #include <filesystem>
 #include <string>
+
 #include <windows.h>
 #include "Registry.hpp"
+#include "CMD_manager.hpp"
 
 LRESULT CALLBACK WindowProc(HWND hwnd, UINT uMsg, WPARAM wParam, LPARAM lParam) {
     if (uMsg == WM_DESTROY) { // Если пользователь нажал на крестик

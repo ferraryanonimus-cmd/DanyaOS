@@ -28,5 +28,11 @@
   "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\Kernel.cpp.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\Kernel.cpp",
   "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/Kernel.cpp",
   "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/untitled.dir/Kernel.cpp.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\CMD_manager.cpp.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\CMD_manager.cpp",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/CMD_manager.cpp",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/untitled.dir/CMD_manager.cpp.obj"
 }
 ]

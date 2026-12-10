@@ -3,6 +3,7 @@
 //
 
 #include "Dispatcher.hpp"
+#include "CMD_manager.hpp"
 
 #include <filesystem>
 
@@ -121,7 +122,7 @@ bool Execute_command(const std::string& command, const std::string& argument, co
 
                     std::cout << "Enter the text (finish with 'end'): " << std::endl;
                     for (;;) {
-                        std::getline(std::cin, line);
+                        line = request_input();
                         if (line == "end" || line == "конец") break;
                         content += line + "\n";
                     }

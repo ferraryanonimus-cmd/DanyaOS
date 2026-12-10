@@ -34,7 +34,6 @@ void init_commands() {
     commands["move"] = Registry(9, "move a file or dir to a directory");
     commands["переместить"] = Registry(9, "Перемещает файл или папку в папку");
 
-
     commands["help"] = Registry(10, "You just entered it");
     commands["помощь"] = Registry(10, "Ты только что её ввёл");
 

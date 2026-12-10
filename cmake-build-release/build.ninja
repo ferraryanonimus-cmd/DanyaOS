@@ -89,6 +89,14 @@ build CMakeFiles/untitled.dir/Kernel.cpp.obj: CXX_COMPILER__untitled_unscanned_R
   OBJECT_FILE_DIR = CMakeFiles\untitled.dir
   TARGET_SUPPORT_DIR = CMakeFiles\untitled.dir
 
+build CMakeFiles/untitled.dir/CMD_manager.cpp.obj: CXX_COMPILER__untitled_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/CMD_manager.cpp || cmake_object_order_depends_target_untitled
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\untitled.dir\CMD_manager.cpp.obj.d
+  FLAGS = -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\untitled.dir
+  OBJECT_FILE_DIR = CMakeFiles\untitled.dir
+  TARGET_SUPPORT_DIR = CMakeFiles\untitled.dir
+
 
 # =============================================================================
 # Link build statements for EXECUTABLE target untitled
@@ -97,9 +105,10 @@ build CMakeFiles/untitled.dir/Kernel.cpp.obj: CXX_COMPILER__untitled_unscanned_R
 #############################################
 # Link the executable untitled.exe
 
-build untitled.exe: CXX_EXECUTABLE_LINKER__untitled_Release CMakeFiles/untitled.dir/main.cpp.obj CMakeFiles/untitled.dir/Registry.cpp.obj CMakeFiles/untitled.dir/Parser.cpp.obj CMakeFiles/untitled.dir/Dispatcher.cpp.obj CMakeFiles/untitled.dir/Kernel.cpp.obj
+build untitled.exe: CXX_EXECUTABLE_LINKER__untitled_Release CMakeFiles/untitled.dir/main.cpp.obj CMakeFiles/untitled.dir/Registry.cpp.obj CMakeFiles/untitled.dir/Parser.cpp.obj CMakeFiles/untitled.dir/Dispatcher.cpp.obj CMakeFiles/untitled.dir/Kernel.cpp.obj CMakeFiles/untitled.dir/CMD_manager.cpp.obj
   CONFIG = Release
   FLAGS = -O3 -DNDEBUG
+  LINK_FLAGS = -static -static-libgcc -static-libstdc++ -lwinpthread
   LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\untitled.dir
   POST_BUILD = cd .
