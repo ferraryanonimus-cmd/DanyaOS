@@ -15,4 +15,5 @@ std::string request_input(const std::string& text) {
     std::string result;
     std::getline(std::cin, result);
     return result;
+    
 }
