@@ -42,19 +42,75 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="76d8da44-df8f-415a-be6b-be54ece898b0" name="Changes" comment="Clean project: remove binaries again">
-      <change afterPath="$PROJECT_DIR$/CMD_manager.cpp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CMD_manager.hpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lapi.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lapi.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lauxlib.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lauxlib.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lbaselib.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lcode.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lcode.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lcorolib.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lctype.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lctype.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/ldblib.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/ldebug.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/ldebug.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/ldo.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/ldo.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/ldump.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lfunc.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lfunc.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lgc.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lgc.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/linit.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/liolib.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/ljumptab.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/llex.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/llex.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/llimits.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lmathlib.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lmem.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lmem.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/loadlib.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lobject.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lobject.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lopcodes.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lopcodes.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lopnames.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/loslib.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lparser.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lparser.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lprefix.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lstate.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lstate.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lstring.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lstring.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lstrlib.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/ltable.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/ltable.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/ltablib.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/ltm.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/ltm.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lua.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lua.hpp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/luaconf.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lualib.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lundump.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lundump.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lutf8lib.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lvm.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lvm.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lzio.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/external/lua/lzio.h" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/CMakeLists.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Dispatcher.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Dispatcher.cpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Kernel.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Kernel.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Parser.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Parser.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Kernel.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/Kernel.hpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Registry.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/Registry.cpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/cmake-build-release/.ninja_deps" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-release/.ninja_deps" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/cmake-build-release/.ninja_log" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-release/.ninja_log" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/cmake-build-release/CMakeCache.txt" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-release/CMakeCache.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cmake-build-release/CMakeFiles/clion-Release-log.txt" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-release/CMakeFiles/clion-Release-log.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/cmake-build-release/Testing/Temporary/LastTest.log" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-release/Testing/Temporary/LastTest.log" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/cmake-build-release/build.ninja" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-release/build.ninja" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/cmake-build-release/compile_commands.json" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-release/compile_commands.json" afterDir="false" />
@@ -111,48 +167,53 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;C/C++ File.17_question_EGE.cpp.executor&quot;: &quot;Run&quot;,
-    &quot;C/C++ File.Ege_num_25_type_two.cpp.executor&quot;: &quot;Run&quot;,
-    &quot;C/C++ File.Ege_number24_two.cpp.executor&quot;: &quot;Run&quot;,
-    &quot;C/C++ File.Ege_number_24.cpp.executor&quot;: &quot;Run&quot;,
-    &quot;C/C++ File.Ege_number_25.cpp.executor&quot;: &quot;Run&quot;,
-    &quot;C/C++ File.Question_17_two.cpp.executor&quot;: &quot;Run&quot;,
-    &quot;C/C++ File.The_TwoWeekStuding.cpp.executor&quot;: &quot;Run&quot;,
-    &quot;C/C++ File.main.cpp.executor&quot;: &quot;Run&quot;,
-    &quot;C/C++ File.test_filesystem.cpp.executor&quot;: &quot;Run&quot;,
-    &quot;CMake Application.untitled.executor&quot;: &quot;Run&quot;,
-    &quot;CMake Debug.untitled.executor&quot;: &quot;Debug&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.RadMigrateCodeStyle&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.west.config.association.type.startup.service&quot;: &quot;true&quot;,
-    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
-    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/ferra/CLionProjects/untitled/main.cpp&quot;,
-    &quot;org.rust.first.attach.projects&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;vcs.Git&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "C/C++ File.17_question_EGE.cpp.executor": "Run",
+    "C/C++ File.Ege_num_25_type_two.cpp.executor": "Run",
+    "C/C++ File.Ege_number24_two.cpp.executor": "Run",
+    "C/C++ File.Ege_number_24.cpp.executor": "Run",
+    "C/C++ File.Ege_number_25.cpp.executor": "Run",
+    "C/C++ File.Question_17_two.cpp.executor": "Run",
+    "C/C++ File.The_TwoWeekStuding.cpp.executor": "Run",
+    "C/C++ File.main.cpp.executor": "Run",
+    "C/C++ File.test_filesystem.cpp.executor": "Run",
+    "CMake Application.untitled.executor": "Run",
+    "CMake Debug.untitled.executor": "Debug",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "RunOnceActivity.west.config.association.type.startup.service": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/ferra/CLionProjects/untitled/main.cpp",
+    "org.rust.first.attach.projects": "true",
+    "settings.editor.selected.configurable": "vcs.Git",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="Push.Settings">
     <option name="SHOW_DETAILS_PANEL" value="false" />
   </component>
   <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Danil_Tkachenco\Desktop\DanyaOS-main\external\lua" />
+    </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Danil_Tkachenco\Desktop\DanyaOS-main\external" />
       <recent name="C:\Users\ferra\CLionProjects\untitled\cmake-build-release" />
       <recent name="C:\Users\ferra\CLionProjects\untitled" />
     </key>
@@ -162,11 +223,6 @@
       <method v="2" />
     </configuration>
     <configuration name="FLAC" type="CMakeRunConfiguration" factoryName="Application" folderName="Dependencies" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="untitled" TARGET_NAME="FLAC" CONFIG_NAME="Release">
-      <method v="2">
-        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
-      </method>
-    </configuration>
-    <configuration default="true" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
       <method v="2">
         <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
       </method>
@@ -390,7 +446,8 @@
       <workItem from="1785502686132" duration="1508000" />
       <workItem from="1785676701280" duration="6131000" />
       <workItem from="1785760001486" duration="1690000" />
-      <workItem from="1796904589302" duration="6039000" />
+      <workItem from="1796904589302" duration="6337000" />
+      <workItem from="1796992552716" duration="3940000" />
     </task>
     <task id="LOCAL-00001" summary="Clean project: remove binaries">
       <option name="closed" value="true" />

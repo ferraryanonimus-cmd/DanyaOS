@@ -177,7 +177,16 @@ bool Execute_command(const std::string& command, const std::string& argument, co
             case 10: {
                 help_function();
             }
-
+            case 11: {
+                switch (it2->second) {
+                    case 1: {
+                        short result = run_file(argument2);
+                        return false;
+                    }
+                    default:
+                        return false;
+                }
+            }
             default:
                 return false;
         }

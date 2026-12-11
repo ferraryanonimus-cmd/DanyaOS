@@ -41,60 +41,458 @@ include CMakeFiles/rules.ninja
 
 cmake_ninja_workdir = C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/
 # =============================================================================
+# Object build statements for STATIC_LIBRARY target lua_lib
+
+
+#############################################
+# Order-only phony target for lua_lib
+
+build cmake_object_order_depends_target_lua_lib: phony || .
+
+build CMakeFiles/lua_lib.dir/external/lua/lapi.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lapi.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\lapi.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/lauxlib.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lauxlib.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\lauxlib.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/lbaselib.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lbaselib.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\lbaselib.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/lcode.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lcode.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\lcode.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/lcorolib.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lcorolib.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\lcorolib.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/lctype.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lctype.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\lctype.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/ldblib.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/ldblib.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\ldblib.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/ldebug.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/ldebug.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\ldebug.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/ldo.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/ldo.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\ldo.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/ldump.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/ldump.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\ldump.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/lfunc.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lfunc.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\lfunc.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/lgc.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lgc.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\lgc.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/linit.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/linit.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\linit.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/liolib.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/liolib.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\liolib.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/llex.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/llex.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\llex.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/lmathlib.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lmathlib.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\lmathlib.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/lmem.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lmem.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\lmem.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/loadlib.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/loadlib.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\loadlib.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/lobject.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lobject.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\lobject.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/lopcodes.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lopcodes.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\lopcodes.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/loslib.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/loslib.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\loslib.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/lparser.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lparser.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\lparser.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/lstate.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lstate.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\lstate.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/lstring.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lstring.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\lstring.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/lstrlib.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lstrlib.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\lstrlib.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/ltable.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/ltable.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\ltable.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/ltablib.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/ltablib.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\ltablib.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/ltm.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/ltm.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\ltm.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/lundump.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lundump.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\lundump.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/lutf8lib.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lutf8lib.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\lutf8lib.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/lvm.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lvm.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\lvm.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+build CMakeFiles/lua_lib.dir/external/lua/lzio.c.obj: C_COMPILER__lua_lib_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lzio.c || cmake_object_order_depends_target_lua_lib
+  CONFIG = Release
+  DEP_FILE = CMakeFiles\lua_lib.dir\external\lua\lzio.c.obj.d
+  FLAGS = -O3 -DNDEBUG -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  OBJECT_FILE_DIR = CMakeFiles\lua_lib.dir\external\lua
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+
+# =============================================================================
+# Link build statements for STATIC_LIBRARY target lua_lib
+
+
+#############################################
+# Link the static library liblua_lib.a
+
+build liblua_lib.a: C_STATIC_LIBRARY_LINKER__lua_lib_Release CMakeFiles/lua_lib.dir/external/lua/lapi.c.obj CMakeFiles/lua_lib.dir/external/lua/lauxlib.c.obj CMakeFiles/lua_lib.dir/external/lua/lbaselib.c.obj CMakeFiles/lua_lib.dir/external/lua/lcode.c.obj CMakeFiles/lua_lib.dir/external/lua/lcorolib.c.obj CMakeFiles/lua_lib.dir/external/lua/lctype.c.obj CMakeFiles/lua_lib.dir/external/lua/ldblib.c.obj CMakeFiles/lua_lib.dir/external/lua/ldebug.c.obj CMakeFiles/lua_lib.dir/external/lua/ldo.c.obj CMakeFiles/lua_lib.dir/external/lua/ldump.c.obj CMakeFiles/lua_lib.dir/external/lua/lfunc.c.obj CMakeFiles/lua_lib.dir/external/lua/lgc.c.obj CMakeFiles/lua_lib.dir/external/lua/linit.c.obj CMakeFiles/lua_lib.dir/external/lua/liolib.c.obj CMakeFiles/lua_lib.dir/external/lua/llex.c.obj CMakeFiles/lua_lib.dir/external/lua/lmathlib.c.obj CMakeFiles/lua_lib.dir/external/lua/lmem.c.obj CMakeFiles/lua_lib.dir/external/lua/loadlib.c.obj CMakeFiles/lua_lib.dir/external/lua/lobject.c.obj CMakeFiles/lua_lib.dir/external/lua/lopcodes.c.obj CMakeFiles/lua_lib.dir/external/lua/loslib.c.obj CMakeFiles/lua_lib.dir/external/lua/lparser.c.obj CMakeFiles/lua_lib.dir/external/lua/lstate.c.obj CMakeFiles/lua_lib.dir/external/lua/lstring.c.obj CMakeFiles/lua_lib.dir/external/lua/lstrlib.c.obj CMakeFiles/lua_lib.dir/external/lua/ltable.c.obj CMakeFiles/lua_lib.dir/external/lua/ltablib.c.obj CMakeFiles/lua_lib.dir/external/lua/ltm.c.obj CMakeFiles/lua_lib.dir/external/lua/lundump.c.obj CMakeFiles/lua_lib.dir/external/lua/lutf8lib.c.obj CMakeFiles/lua_lib.dir/external/lua/lvm.c.obj CMakeFiles/lua_lib.dir/external/lua/lzio.c.obj
+  CONFIG = Release
+  LANGUAGE_COMPILE_FLAGS = -O3 -DNDEBUG
+  OBJECT_DIR = CMakeFiles\lua_lib.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_COMPILE_PDB = CMakeFiles\lua_lib.dir\lua_lib.pdb
+  TARGET_FILE = liblua_lib.a
+  TARGET_PDB = liblua_lib.pdb
+  TARGET_SUPPORT_DIR = CMakeFiles\lua_lib.dir
+
+# =============================================================================
 # Object build statements for EXECUTABLE target untitled
 
 
 #############################################
 # Order-only phony target for untitled
 
-build cmake_object_order_depends_target_untitled: phony || .
+build cmake_object_order_depends_target_untitled: phony || cmake_object_order_depends_target_lua_lib
 
 build CMakeFiles/untitled.dir/main.cpp.obj: CXX_COMPILER__untitled_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/main.cpp || cmake_object_order_depends_target_untitled
   CONFIG = Release
   DEP_FILE = CMakeFiles\untitled.dir\main.cpp.obj.d
   FLAGS = -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
   OBJECT_DIR = CMakeFiles\untitled.dir
   OBJECT_FILE_DIR = CMakeFiles\untitled.dir
+  TARGET_COMPILE_PDB = CMakeFiles\untitled.dir\
+  TARGET_PDB = untitled.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\untitled.dir
 
 build CMakeFiles/untitled.dir/Registry.cpp.obj: CXX_COMPILER__untitled_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/Registry.cpp || cmake_object_order_depends_target_untitled
   CONFIG = Release
   DEP_FILE = CMakeFiles\untitled.dir\Registry.cpp.obj.d
   FLAGS = -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
   OBJECT_DIR = CMakeFiles\untitled.dir
   OBJECT_FILE_DIR = CMakeFiles\untitled.dir
+  TARGET_COMPILE_PDB = CMakeFiles\untitled.dir\
+  TARGET_PDB = untitled.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\untitled.dir
 
 build CMakeFiles/untitled.dir/Parser.cpp.obj: CXX_COMPILER__untitled_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/Parser.cpp || cmake_object_order_depends_target_untitled
   CONFIG = Release
   DEP_FILE = CMakeFiles\untitled.dir\Parser.cpp.obj.d
   FLAGS = -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
   OBJECT_DIR = CMakeFiles\untitled.dir
   OBJECT_FILE_DIR = CMakeFiles\untitled.dir
+  TARGET_COMPILE_PDB = CMakeFiles\untitled.dir\
+  TARGET_PDB = untitled.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\untitled.dir
 
 build CMakeFiles/untitled.dir/Dispatcher.cpp.obj: CXX_COMPILER__untitled_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/Dispatcher.cpp || cmake_object_order_depends_target_untitled
   CONFIG = Release
   DEP_FILE = CMakeFiles\untitled.dir\Dispatcher.cpp.obj.d
   FLAGS = -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
   OBJECT_DIR = CMakeFiles\untitled.dir
   OBJECT_FILE_DIR = CMakeFiles\untitled.dir
+  TARGET_COMPILE_PDB = CMakeFiles\untitled.dir\
+  TARGET_PDB = untitled.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\untitled.dir
 
 build CMakeFiles/untitled.dir/Kernel.cpp.obj: CXX_COMPILER__untitled_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/Kernel.cpp || cmake_object_order_depends_target_untitled
   CONFIG = Release
   DEP_FILE = CMakeFiles\untitled.dir\Kernel.cpp.obj.d
   FLAGS = -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
   OBJECT_DIR = CMakeFiles\untitled.dir
   OBJECT_FILE_DIR = CMakeFiles\untitled.dir
+  TARGET_COMPILE_PDB = CMakeFiles\untitled.dir\
+  TARGET_PDB = untitled.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\untitled.dir
 
 build CMakeFiles/untitled.dir/CMD_manager.cpp.obj: CXX_COMPILER__untitled_unscanned_Release C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/CMD_manager.cpp || cmake_object_order_depends_target_untitled
   CONFIG = Release
   DEP_FILE = CMakeFiles\untitled.dir\CMD_manager.cpp.obj.d
   FLAGS = -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always
+  INCLUDES = -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua
   OBJECT_DIR = CMakeFiles\untitled.dir
   OBJECT_FILE_DIR = CMakeFiles\untitled.dir
+  TARGET_COMPILE_PDB = CMakeFiles\untitled.dir\
+  TARGET_PDB = untitled.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\untitled.dir
 
 
@@ -105,17 +503,18 @@ build CMakeFiles/untitled.dir/CMD_manager.cpp.obj: CXX_COMPILER__untitled_unscan
 #############################################
 # Link the executable untitled.exe
 
-build untitled.exe: CXX_EXECUTABLE_LINKER__untitled_Release CMakeFiles/untitled.dir/main.cpp.obj CMakeFiles/untitled.dir/Registry.cpp.obj CMakeFiles/untitled.dir/Parser.cpp.obj CMakeFiles/untitled.dir/Dispatcher.cpp.obj CMakeFiles/untitled.dir/Kernel.cpp.obj CMakeFiles/untitled.dir/CMD_manager.cpp.obj
+build untitled.exe: CXX_EXECUTABLE_LINKER__untitled_Release CMakeFiles/untitled.dir/main.cpp.obj CMakeFiles/untitled.dir/Registry.cpp.obj CMakeFiles/untitled.dir/Parser.cpp.obj CMakeFiles/untitled.dir/Dispatcher.cpp.obj CMakeFiles/untitled.dir/Kernel.cpp.obj CMakeFiles/untitled.dir/CMD_manager.cpp.obj | liblua_lib.a || liblua_lib.a
   CONFIG = Release
   FLAGS = -O3 -DNDEBUG
   LINK_FLAGS = -static -static-libgcc -static-libstdc++ -lwinpthread
-  LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  LINK_LIBRARIES = liblua_lib.a  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\untitled.dir
   POST_BUILD = cd .
   PRE_LINK = cd .
+  TARGET_COMPILE_PDB = CMakeFiles\untitled.dir\
   TARGET_FILE = untitled.exe
   TARGET_IMPLIB = libuntitled.dll.a
-  TARGET_PDB = untitled.exe.dbg
+  TARGET_PDB = untitled.pdb
   TARGET_SUPPORT_DIR = CMakeFiles\untitled.dir
 
 
@@ -144,6 +543,8 @@ build rebuild_cache: phony CMakeFiles/rebuild_cache.util
 # =============================================================================
 # Target aliases.
 
+build lua_lib: phony liblua_lib.a
+
 build untitled: phony untitled.exe
 
 # =============================================================================
@@ -154,7 +555,7 @@ build untitled: phony untitled.exe
 #############################################
 # Folder: C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release
 
-build all: phony untitled.exe
+build all: phony liblua_lib.a untitled.exe
 
 # =============================================================================
 # Built-in targets
@@ -163,14 +564,14 @@ build all: phony untitled.exe
 #############################################
 # Re-run CMake if any of its inputs changed.
 
-build build.ninja C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/cmake_install.cmake: RERUN_CMAKE | C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeCXXInformation.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeCommonLanguageInclude.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeGenericSystem.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeInitializeConfigs.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeLanguageInformation.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeRCInformation.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeSystemSpecificInformation.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeSystemSpecificInitialize.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/GNU-CXX.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/GNU.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Linker/GNU-CXX.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Linker/GNU.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Linker/GNU.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Linker/Windows-GNU-CXX.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Linker/Windows-GNU.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Windows-GNU-CXX-ABI.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Windows-GNU-CXX.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Windows-GNU.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Windows-Initialize.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Windows-windres.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Windows.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/WindowsPaths.cmake C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/CMakeLists.txt CMakeCache.txt CMakeFiles/4.2.2/CMakeCXXCompiler.cmake CMakeFiles/4.2.2/CMakeRCCompiler.cmake CMakeFiles/4.2.2/CMakeSystem.cmake
+build build.ninja C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/cmake_install.cmake: RERUN_CMAKE | C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeCCompiler.cmake.in C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeCCompilerABI.c C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeCInformation.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeCXXInformation.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeCommonLanguageInclude.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeCompilerIdDetection.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeDetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeDetermineCompilerSupport.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeGenericSystem.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeInitializeConfigs.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeLanguageInformation.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeParseImplicitIncludeInfo.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeParseImplicitLinkInfo.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeParseLibraryArchitecture.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeRCInformation.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeSystemSpecificInformation.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeSystemSpecificInitialize.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeTestCompilerCommon.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/ADSP-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/ARMCC-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/ARMClang-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/AppleClang-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/Borland-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/Bruce-C-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/Clang-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/Clang-DetermineCompilerInternal.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/Compaq-C-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/Cray-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/CrayClang-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/Diab-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/Embarcadero-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/Fujitsu-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/GHS-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/GNU-C-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/GNU-C.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/GNU-CXX.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/GNU-FindBinUtils.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/GNU.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/HP-C-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/IAR-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/IBMCPP-C-DetermineVersionInternal.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/IBMClang-C-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/Intel-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/LCC-C-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/MSVC-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/NVHPC-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/NVIDIA-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/OrangeC-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/PGI-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/PathScale-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/Renesas-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/SCO-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/SDCC-C-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/SunPro-C-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/TI-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/TIClang-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/Tasking-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/TinyCC-C-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/VisualAge-C-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/Watcom-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/XL-C-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/XLClang-C-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/zOS-C-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Internal/CMakeCLinkerInformation.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Internal/CMakeDetermineLinkerId.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Internal/CMakeInspectCLinker.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Internal/FeatureTesting.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Linker/GNU-C.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Linker/GNU-CXX.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Linker/GNU.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Linker/GNU.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Linker/Windows-GNU-C.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Linker/Windows-GNU-CXX.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Linker/Windows-GNU.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Windows-GNU-C-ABI.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Windows-GNU-C.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Windows-GNU-CXX-ABI.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Windows-GNU-CXX.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Windows-GNU.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Windows-Initialize.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Windows-windres.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Windows.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/WindowsPaths.cmake C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/CMakeLists.txt CMakeCache.txt CMakeFiles/4.2.2/CMakeCCompiler.cmake CMakeFiles/4.2.2/CMakeCXXCompiler.cmake CMakeFiles/4.2.2/CMakeRCCompiler.cmake CMakeFiles/4.2.2/CMakeSystem.cmake
   pool = console
 
 
 #############################################
 # A missing CMake input file is not an error.
 
-build C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeCXXInformation.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeCommonLanguageInclude.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeGenericSystem.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeInitializeConfigs.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeLanguageInformation.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeRCInformation.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeSystemSpecificInformation.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeSystemSpecificInitialize.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/GNU-CXX.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/GNU.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Linker/GNU-CXX.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Linker/GNU.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Linker/GNU.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Linker/Windows-GNU-CXX.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Linker/Windows-GNU.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Windows-GNU-CXX-ABI.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Windows-GNU-CXX.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Windows-GNU.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Windows-Initialize.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Windows-windres.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Windows.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/WindowsPaths.cmake C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/CMakeLists.txt CMakeCache.txt CMakeFiles/4.2.2/CMakeCXXCompiler.cmake CMakeFiles/4.2.2/CMakeRCCompiler.cmake CMakeFiles/4.2.2/CMakeSystem.cmake: phony
+build C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeCCompiler.cmake.in C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeCCompilerABI.c C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeCInformation.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeCXXInformation.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeCommonLanguageInclude.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeCompilerIdDetection.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeDetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeDetermineCompilerSupport.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeGenericSystem.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeInitializeConfigs.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeLanguageInformation.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeParseImplicitIncludeInfo.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeParseImplicitLinkInfo.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeParseLibraryArchitecture.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeRCInformation.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeSystemSpecificInformation.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeSystemSpecificInitialize.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/CMakeTestCompilerCommon.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/ADSP-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/ARMCC-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/ARMClang-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/AppleClang-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/Borland-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/Bruce-C-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/Clang-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/Clang-DetermineCompilerInternal.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/Compaq-C-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/Cray-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/CrayClang-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/Diab-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/Embarcadero-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/Fujitsu-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/GHS-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/GNU-C-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/GNU-C.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/GNU-CXX.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/GNU-FindBinUtils.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/GNU.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/HP-C-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/IAR-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/IBMCPP-C-DetermineVersionInternal.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/IBMClang-C-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/Intel-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/LCC-C-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/MSVC-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/NVHPC-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/NVIDIA-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/OrangeC-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/PGI-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/PathScale-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/Renesas-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/SCO-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/SDCC-C-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/SunPro-C-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/TI-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/TIClang-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/Tasking-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/TinyCC-C-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/VisualAge-C-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/Watcom-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/XL-C-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/XLClang-C-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Compiler/zOS-C-DetermineCompiler.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Internal/CMakeCLinkerInformation.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Internal/CMakeDetermineLinkerId.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Internal/CMakeInspectCLinker.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Internal/FeatureTesting.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Linker/GNU-C.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Linker/GNU-CXX.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Linker/GNU.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Linker/GNU.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Linker/Windows-GNU-C.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Linker/Windows-GNU-CXX.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Linker/Windows-GNU.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Windows-GNU-C-ABI.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Windows-GNU-C.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Windows-GNU-CXX-ABI.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Windows-GNU-CXX.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Windows-GNU.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Windows-Initialize.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Windows-windres.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/Windows.cmake C$:/Program$ Files/JetBrains/CLion$ 2026.1.1/bin/cmake/win/x64/share/cmake-4.2/Modules/Platform/WindowsPaths.cmake C$:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/CMakeLists.txt CMakeCache.txt CMakeFiles/4.2.2/CMakeCCompiler.cmake CMakeFiles/4.2.2/CMakeCXXCompiler.cmake CMakeFiles/4.2.2/CMakeRCCompiler.cmake CMakeFiles/4.2.2/CMakeSystem.cmake: phony
 
 
 #############################################

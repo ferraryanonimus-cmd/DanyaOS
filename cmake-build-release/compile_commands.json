@@ -1,37 +1,229 @@
 [
 {
   "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
-  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\main.cpp.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\main.cpp",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\lapi.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\lapi.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lapi.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/lapi.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\lauxlib.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\lauxlib.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lauxlib.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/lauxlib.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\lbaselib.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\lbaselib.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lbaselib.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/lbaselib.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\lcode.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\lcode.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lcode.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/lcode.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\lcorolib.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\lcorolib.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lcorolib.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/lcorolib.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\lctype.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\lctype.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lctype.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/lctype.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\ldblib.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\ldblib.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/ldblib.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/ldblib.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\ldebug.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\ldebug.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/ldebug.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/ldebug.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\ldo.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\ldo.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/ldo.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/ldo.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\ldump.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\ldump.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/ldump.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/ldump.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\lfunc.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\lfunc.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lfunc.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/lfunc.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\lgc.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\lgc.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lgc.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/lgc.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\linit.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\linit.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/linit.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/linit.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\liolib.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\liolib.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/liolib.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/liolib.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\llex.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\llex.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/llex.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/llex.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\lmathlib.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\lmathlib.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lmathlib.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/lmathlib.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\lmem.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\lmem.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lmem.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/lmem.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\loadlib.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\loadlib.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/loadlib.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/loadlib.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\lobject.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\lobject.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lobject.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/lobject.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\lopcodes.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\lopcodes.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lopcodes.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/lopcodes.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\loslib.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\loslib.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/loslib.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/loslib.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\lparser.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\lparser.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lparser.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/lparser.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\lstate.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\lstate.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lstate.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/lstate.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\lstring.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\lstring.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lstring.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/lstring.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\lstrlib.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\lstrlib.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lstrlib.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/lstrlib.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\ltable.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\ltable.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/ltable.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/ltable.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\ltablib.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\ltablib.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/ltablib.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/ltablib.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\ltm.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\ltm.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/ltm.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/ltm.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\lundump.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\lundump.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lundump.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/lundump.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\lutf8lib.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\lutf8lib.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lutf8lib.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/lutf8lib.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\lvm.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\lvm.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lvm.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/lvm.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\gcc.exe -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -fdiagnostics-color=always -o CMakeFiles\\lua_lib.dir\\external\\lua\\lzio.c.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\external\\lua\\lzio.c",
+  "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua/lzio.c",
+  "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/lua_lib.dir/external/lua/lzio.c.obj"
+},
+{
+  "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\main.cpp.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\main.cpp",
   "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/main.cpp",
   "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/untitled.dir/main.cpp.obj"
 },
 {
   "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
-  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\Registry.cpp.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\Registry.cpp",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\Registry.cpp.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\Registry.cpp",
   "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/Registry.cpp",
   "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/untitled.dir/Registry.cpp.obj"
 },
 {
   "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
-  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\Parser.cpp.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\Parser.cpp",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\Parser.cpp.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\Parser.cpp",
   "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/Parser.cpp",
   "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/untitled.dir/Parser.cpp.obj"
 },
 {
   "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
-  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\Dispatcher.cpp.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\Dispatcher.cpp",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\Dispatcher.cpp.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\Dispatcher.cpp",
   "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/Dispatcher.cpp",
   "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/untitled.dir/Dispatcher.cpp.obj"
 },
 {
   "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
-  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\Kernel.cpp.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\Kernel.cpp",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\Kernel.cpp.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\Kernel.cpp",
   "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/Kernel.cpp",
   "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/untitled.dir/Kernel.cpp.obj"
 },
 {
   "directory": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release",
-  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\CMD_manager.cpp.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\CMD_manager.cpp",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE -IC:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/external/lua -O3 -DNDEBUG -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\CMD_manager.cpp.obj -c C:\\Users\\Danil_Tkachenco\\Desktop\\DanyaOS-main\\CMD_manager.cpp",
   "file": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/CMD_manager.cpp",
   "output": "C:/Users/Danil_Tkachenco/Desktop/DanyaOS-main/cmake-build-release/CMakeFiles/untitled.dir/CMD_manager.cpp.obj"
 }

@@ -22,3 +22,4 @@ short move_object(const std::string& object_name, const std::string& path);
 Read_Result files_list();
 short create_window(const std::string& window_name);
 void help_function();
+short run_file(const std::string& file_name);

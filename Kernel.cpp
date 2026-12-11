@@ -160,3 +160,12 @@ void help_function() {
         std::cout << key << ": " << value.description << "\n";
     }
 }
+
+short run_file(const std::string& file_name) {
+    try {
+        print("DanyaOS can’t run files yet, but everything will be available soon!");
+        return 0;
+    } catch (...) {
+        return 1;
+    }
+}
