@@ -6,6 +6,7 @@
 #include "Parser.hpp"
 #include "Dispatcher.hpp"
 #include "CMD_manager.hpp"
+#include "Types.hpp"
 
 #include <string>
 #include <iostream>
@@ -29,10 +30,12 @@ void run_parser() {
 
         //bool space_is_found = false;
         //int space_position = 0; на всякий случай оставлю.
-
+        
+        CommandData cmd;
+        
         input = request_input("enter command: ");
 
-        std::vector<std::string*> args_and_cmd{&command, &arg, &arg2};
+        std::vector<std::string*> args_and_cmd{&cmd.command, &cmd.argument, &cmd.argument2};
 
         std::stringstream ss(input);
 
@@ -42,7 +45,7 @@ void run_parser() {
             }
         }
 
-        if (Execute_command(command, arg, arg2)) {
+        if (Execute_command(cmd)) {
             break;
         }
     }

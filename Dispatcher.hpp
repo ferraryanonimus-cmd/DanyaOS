@@ -4,5 +4,7 @@
 
 #pragma once
 #include <string>
+#include "Types.hpp"
 
-bool Execute_command(const std::string& command, const std::string& argument, const std::string& argument2);
+// функция принимает только одну "коробку" подробнее в Types.hpp
+bool Execute_command(CommandData& cmd); 

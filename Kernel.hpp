@@ -6,11 +6,6 @@
 
 #include <string>
 
-struct Read_Result {
-    short status;
-    std::string content;
-};
-
 bool clear();
 short create_file(const std::string& file_name);
 short create_dir(const std::string& dir_name);
@@ -22,4 +17,3 @@ short move_object(const std::string& object_name, const std::string& path);
 Read_Result files_list();
 short create_window(const std::string& window_name);
 void help_function();
-short run_file(const std::string& file_name);

@@ -3,6 +3,8 @@
 //
 
 #include "Registry.hpp"
+#include "Types.hpp"
+
 
 void init_commands() {
     commands["выход"] = Registry(1, "выходит из системы");
@@ -37,8 +39,6 @@ void init_commands() {
     commands["help"] = Registry(10, "You just entered it");
     commands["помощь"] = Registry(10, "Ты только что её ввёл");
 
-    commands["run"] = Registry(11, "run a file");
-    commands["запустить"] = Registry(11, "запускает файл");
 }
 
 void init_objects() {

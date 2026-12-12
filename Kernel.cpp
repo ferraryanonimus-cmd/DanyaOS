@@ -11,6 +11,7 @@
 #include <windows.h>
 #include "Registry.hpp"
 #include "CMD_manager.hpp"
+#include "Types.hpp"
 
 LRESULT CALLBACK WindowProc(HWND hwnd, UINT uMsg, WPARAM wParam, LPARAM lParam) {
     if (uMsg == WM_DESTROY) { // Если пользователь нажал на крестик
@@ -19,11 +20,6 @@ LRESULT CALLBACK WindowProc(HWND hwnd, UINT uMsg, WPARAM wParam, LPARAM lParam) 
     }
     return DefWindowProc(hwnd, uMsg, wParam, lParam); // Стандартное поведение для всего остального
 }
-
-struct Read_Result {
-    short status;
-    std::string content;
-};
 
 bool clear() {
     return system("cls") == 0;
@@ -158,14 +154,5 @@ void create_window(const std::string& window_name) {
 void help_function() {
     for (const auto& [key, value] : commands) {
         std::cout << key << ": " << value.description << "\n";
-    }
-}
-
-short run_file(const std::string& file_name) {
-    try {
-        print("DanyaOS can’t run files yet, but everything will be available soon!");
-        return 0;
-    } catch (...) {
-        return 1;
     }
 }
